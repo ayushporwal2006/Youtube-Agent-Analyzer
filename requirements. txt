@@ -1,5 +1,5 @@
 streamlit
-agno
+agno>=2.0.0
 groq
 python-dotenv
 youtube-transcript-api
